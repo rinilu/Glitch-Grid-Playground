@@ -1,0 +1,6 @@
+{
+  "name": "Glitch Grid Playground",
+  "description": "An interactive tool to slice images into grids and apply randomized glitch displacement effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
